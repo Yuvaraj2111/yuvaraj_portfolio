@@ -1,6 +1,6 @@
 import type { Project } from "@/types";
 
-/** Add, remove or reorder projects here. Leave github/demo undefined for private work. */
+/** Same order as Selected Projects on the resume; the prototype (an extra, not on the resume) comes last. */
 export const projects: Project[] = [
   {
     slug: "inventora",
@@ -52,24 +52,8 @@ export const projects: Project[] = [
       "Test reporting integration",
       "Execution infrastructure maintenance",
     ],
-    context: "PlumDuo and PlumSolo release programmes.",
+    context: "Plum Duo and Plum Solo release programmes.",
     mockup: "pipeline",
-  },
-  {
-    slug: "medical-visualization",
-    title: "Medical Visualization Prototype",
-    tagline: "Interactive anatomy",
-    description:
-      "A medical visualization prototype focused on creating an engaging landing page and integrating interactive anatomical visualization capabilities.",
-    tech: ["Next.js", "React", "Zygote Body"],
-    features: [
-      "Interactive medical visualization",
-      "Modern landing page",
-      "Integration with anatomical 3D content",
-      "Responsive interface",
-    ],
-    context: "Managerial ownership of the prototype.",
-    mockup: "anatomy",
   },
   {
     slug: "purplebooks",
@@ -86,5 +70,21 @@ export const projects: Project[] = [
     ],
     demo: "https://purplebooks.in",
     mockup: "mobile",
+  },
+  {
+    slug: "medical-visualization",
+    title: "Medical Visualization Prototype",
+    tagline: "Interactive anatomy",
+    description:
+      "A medical visualization prototype focused on creating an engaging landing page and integrating interactive anatomical visualization capabilities.",
+    tech: ["Next.js", "React", "Zygote Body"],
+    features: [
+      "Interactive medical visualization",
+      "Modern landing page",
+      "Integration with anatomical 3D content",
+      "Responsive interface",
+    ],
+    context: "Managerial ownership of the prototype.",
+    mockup: "anatomy",
   },
 ];

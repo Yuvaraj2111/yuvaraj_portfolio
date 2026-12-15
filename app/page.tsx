@@ -12,8 +12,8 @@ export default function Home() {
     <>
       <Hero />
       <About />
-      <Experience />
       <Skills />
+      <Experience />
       <Projects />
       <Achievements />
       <BeyondCode />

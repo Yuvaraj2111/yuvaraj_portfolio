@@ -14,6 +14,7 @@ export type ExperienceItem = {
   location: string;
   roles: Role[];
   tags?: string[];
+  products?: string[]; // products shipped on, shown above the tech tags
   featured?: boolean;
 };
 

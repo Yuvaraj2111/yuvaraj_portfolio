@@ -57,8 +57,19 @@ export function Experience() {
                   ))}
                 </div>
 
+                {item.products && (
+                  <div className="mt-7">
+                    <p className="mb-2.5 text-sm font-medium text-ink">Products worked on</p>
+                    <ul className="flex flex-wrap gap-2" aria-label="Products worked on">
+                      {item.products.map((p) => (
+                        <li key={p} className="rounded-lg border border-pulse/40 bg-pulse/10 px-2.5 py-1 text-xs text-ink">{p}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
                 {item.tags && (
-                  <ul className="mt-7 flex flex-wrap gap-2" aria-label="Technologies">
+                  <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies">
                     {item.tags.map((t) => <li key={t} className="tag">{t}</li>)}
                   </ul>
                 )}

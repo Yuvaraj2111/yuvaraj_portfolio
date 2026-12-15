@@ -19,7 +19,7 @@ export function Skills() {
         {skills.map((g, i) => {
           const Icon = icons[g.icon];
           // first two cards wide, last three narrow → asymmetric grid
-          const span = i < 2 ? "md:col-span-3" : "md:col-span-2";
+          const span = skills.length % 2 === 0 || i < 2 ? "md:col-span-3" : "md:col-span-2";
           return (
             <Reveal key={g.title} className={span}>
               <div

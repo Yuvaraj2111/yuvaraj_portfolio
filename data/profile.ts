@@ -22,7 +22,7 @@ export const profile = {
   photo: "/images/profile.jpg" as string | undefined,
   available: true, // shows the "Open to senior SWE roles" dot in the navbar
   availabilityText: "Open to senior SWE roles",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yuvaraj.vercel.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yuvaraj-portfolio-coral.vercel.app",
 };
 
 export const socials: Social[] = [
@@ -33,14 +33,14 @@ export const socials: Social[] = [
 ];
 
 export const about = {
+  // Profile from the latest resume (public/resume/Yuvaraj-T-Resume.pdf)
+  quote: "The software I work on runs inside hospital rooms, and that changes how I think.",
   paragraphs: [
-    "I'm a software engineer passionate about building reliable applications, improving engineering workflows, and solving complex technical challenges.",
-    "My experience spans software development, CI automation, test framework engineering, and medical software systems. I enjoy combining engineering precision with creative problem-solving to deliver meaningful solutions.",
+    "A flaky build or a missed test isn't a small thing to me. For 4+ years at ICU Medical I've owned CI execution for infusion pump releases, built the automation and tools my team relies on, and picked up full-stack work whenever a problem needed it.",
+    "I like owning things end to end, and I'm looking for a senior role where I can keep doing that.",
   ],
-  // From LinkedIn "About"
-  quote: "The software I write runs inside hospital rooms. That keeps me honest.",
   highlights: [
-    { title: "Software Engineering", text: "Healthcare software for Plum infusion pumps and LifeShield, plus internal full-stack tools." },
+    { title: "Software Engineering", text: "Healthcare software for infusion pumps and LifeShield, plus internal full-stack tools." },
     { title: "Test Automation", text: "Frameworks and tooling that catch regressions before verification does." },
     { title: "CI/CD Engineering", text: "Jenkins environments and execution runs across multiple product releases." },
     { title: "Technical Leadership", text: "Managerial ownership of a medical visualization prototype." },
@@ -58,8 +58,8 @@ export const about = {
 export const navLinks = [
   { id: "home", label: "Home" },
   { id: "about", label: "About" },
-  { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
+  { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
   { id: "achievements", label: "Achievements" },
   { id: "contact", label: "Contact" },

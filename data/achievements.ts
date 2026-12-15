@@ -9,7 +9,7 @@ export const achievements: Achievement[] = [
   },
   {
     title: "CI execution ownership",
-    detail: "Owned CI execution across multiple PlumDuo and PlumSolo software releases.",
+    detail: "Owned CI execution across multiple Plum Duo and Plum Solo software releases.",
     metric: { value: 2, label: "product lines" },
   },
   {
@@ -23,7 +23,7 @@ export const achievements: Achievement[] = [
 ];
 
 export const stats = [
-  { value: 3, suffix: "+", label: "years shipping clinical software" },
+  { value: 4, suffix: "+", label: "years shipping clinical software" },
   { value: 84, suffix: "%", label: "MCA, CEG – Anna University" },
   { value: projects.length, label: "featured projects" },
 ];
